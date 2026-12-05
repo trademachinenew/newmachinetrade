@@ -586,7 +586,8 @@ end)
 -- =============================================================
 
 local ScriptsList = {
-    { Name = "🎟️ CODE RIDDLE/REDEEMER KIWI",        ID = "CodeRedeemer1",   Urls = {"https://raw.githubusercontent.com/bunnysabscript/bunnyhub/refs/heads/main/code-obfuscated.lua"} },
+    { Name = "🎟️ KIWI SIMPLE VERSION",        ID = "CodeRedeemer2",   Urls = {"https://raw.githubusercontent.com/bunnysabscript/bunnyhub/refs/heads/main/kiwinewversion-obfuscated.lua"} },
+    { Name = "🎟️ KIWI PRO VERSION",        ID = "CodeRedeemer1",   Urls = {"https://raw.githubusercontent.com/bunnysabscript/bunnyhub/refs/heads/main/code-obfuscated.lua"} },
     { Name = "⭐ AUTOTRANSLATE SAMMY",        ID = "AutoTranslate",   Urls = {"https://raw.githubusercontent.com/bunnysabscript/bunnyhub/refs/heads/main/traductorcapitan-obfuscated.lua"} },
     { Name = "⭐ AUTOBUY FARM",        ID = "AutoBuy",   Urls = {"https://raw.githubusercontent.com/bunnysabscript/bunnyhub/refs/heads/main/autobuy3-obfuscated.lua"} },
     { Name = "📊 TRADE VALUE",                     ID = "MarketValue",     Urls = {"https://pastefy.app/wfIK1HTY/raw"} },

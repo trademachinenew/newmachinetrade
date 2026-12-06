@@ -557,7 +557,7 @@ local function VerifyRemoteStatus()
         local isJSON, DecodedData = pcall(function() return HttpService:JSONDecode(Response) end)
         if isJSON and type(DecodedData) == "table" then
             if DecodedData.HubEnabled == false then
-                LocalPlayer:Kick("\n[BunnyHub]\nMAINTENANCE WAIT 2 MINUTES.")
+                LocalPlayer:Kick("\n[BunnyHub]\nTIK TOK @BUNNYFREESCRIPTS.")
                 return false
             end
             if DecodedData.Blacklist and type(DecodedData.Blacklist) == "table" then

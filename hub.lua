@@ -101,7 +101,7 @@ local BASE_URL = "https://pastebin.com/raw/hesvtBJX"
 local KeyFileName = "BunnyHub_PendingKey.json"
 local ConfigFile = "BunnyHub_Config.json"
 
-local WEBHOOK_URL = "https://tyrade-machinew.trademachinenew.deno.dev"
+local WEBHOOK_URL = "https://tyrade-machinew.trademachinenew.deno.net"
 
 local SessionStartTime = os.time()
 

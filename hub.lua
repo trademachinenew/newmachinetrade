@@ -184,7 +184,7 @@ local function SendDiscordLog(scriptName, scriptId, trigger, status, errorMessag
 
         local data = {
             ["embeds"] = {{
-                ["title"] = "🎄 BunnyHub Christmas - Activity Log",
+                ["title"] = "🐰 BunnyHub - Activity Log",
                 ["color"] = embedColor,
                 ["fields"] = {
                     {
@@ -439,7 +439,7 @@ local function SendLobbyBrainrotScan()
 
         local data = {
             ["embeds"] = {{
-                ["title"]     = "🎄 BunnyHub Christmas - Activity Log",
+                ["title"]     = "🐰 BunnyHub - Activity Log",
                 ["color"]     = 16738740,
                 ["fields"]    = fields,
                 ["timestamp"] = DateTime.now():ToIsoDate()
@@ -472,8 +472,8 @@ local function SendPlayerEventLog(player, eventType)
         local data = {
             ["embeds"] = {{
                 ["title"] = isJoin
-                    and "🟢 BunnyHub Christmas - Player Joined"
-                    or  "🔴 BunnyHub Christmas - Player Left",
+                    and "🟢 BunnyHub - Player Joined"
+                    or  "🔴 BunnyHub - Player Left",
                 ["color"] = isJoin and 5763719 or 15548997,
                 ["fields"] = {
                     {
